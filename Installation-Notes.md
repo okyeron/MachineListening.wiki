@@ -113,7 +113,8 @@ Unpack the tgz
 On some systems (e.g. Linux) you should run 'ldconfig' now
 to make the shared object available.  You may also need to
 modify your LD_LIBRARY_PATH environment variable to include
-the directory /usr/local/lib
+the directory /usr/local/lib  
+
 	 pi@raspberrypi:~/portaudio $ sudo ldconfig
 
 
