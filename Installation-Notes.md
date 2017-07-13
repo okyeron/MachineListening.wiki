@@ -38,7 +38,7 @@ Run updates
 get libsound-dev
 	 pi@raspberrypi:~ $ sudo apt-get install libasound-dev
 
-Install Terminal Tedium software
+### Install Terminal Tedium software
 	 pi@raspberrypi:~ $ wget https://raw.githubusercontent.com/mxmxmx/terminal_tedium/master/software/install.sh
 
 	 pi@raspberrypi:~ $ sudo chmod +x install.sh
@@ -51,7 +51,7 @@ NOTE WiringPi is already installed by the Terminal Tedium Script
 This installs pd, but does not setup system paths you need to run pd like this
 	 sudo /home/pi/pd-0.47-1/bin/pd
 
-Do you want samba? 
+### Do you want samba? 
 See  https://oshlab.com/setting-samba-raspberry-pi/
 Think about changing directory permissions if needed
 
@@ -70,7 +70,7 @@ Do they work? If not... do we need to grab alsa-utils?
 This one should be there for wm8731 
 	dtoverlay=rpi-proto
 
-Blacklist the onboard audio: 
+### Blacklist the onboard audio: 
 create a file called raspi-blacklist.conf in /etc/modprobe.d/ (if it's not already there) 
 and add this line: blacklist snd_bcm2835
 	 pi@raspberrypi:~ $ sudo nano /etc/modprobe.d/raspi-blacklist.conf
@@ -83,15 +83,16 @@ PortAudio uses "autoconf" tools to generate Makefiles, so install that
 	 pi@raspberrypi:~ $ sudo apt-get install autoconf
 
 get portaudio
-	 pi@raspberrypi:~ $ wget http://www.portaudio.com/archives/pa_stable_v190600_20161030.tgz
+	 pi@raspberrypi:~ $ wget http://www.portaudio.com/archives/pa_stable_v190600_20161030.tgz  
 
-Unpack the tgz 
-	 pi@raspberrypi:~ $ tar zxvf pa_stable_v190600_20161030.tgz
-	 pi@raspberrypi:~ $ cd portaudio/
-	 pi@raspberrypi:~/portaudio $ ./configure --without-jack --without-oss --with-alsa
-	 pi@raspberrypi:~/portaudio $ make clean
-	 pi@raspberrypi:~/portaudio $ make
-	 pi@raspberrypi:~/portaudio $ sudo make install
+Unpack the tgz
+
+    pi@raspberrypi:~ $ tar zxvf pa_stable_v190600_20161030.tgz  
+    pi@raspberrypi:~ $ cd portaudio/  
+    pi@raspberrypi:~/portaudio $ ./configure --without-jack --without-oss --with-alsa  
+    pi@raspberrypi:~/portaudio $ make clean  
+    pi@raspberrypi:~/portaudio $ make  
+    pi@raspberrypi:~/portaudio $ sudo make install  
 
 **IMPORTANT**
 On some systems (e.g. Linux) you should run 'ldconfig' now
@@ -102,35 +103,35 @@ the directory /usr/local/lib
 
 
 
-###Clone machine learning
+### Clone machine learning
 	 pi@raspberrypi:~ $ git clone https://github.com/chrislatina/MachineListening
 	 pi@raspberrypi:~ $ git clone https://github.com/okyeron/MachineListening
 
 pullup.py script has been added to the MachineListening directory on github
 see https://github.com/mxmxmx/terminal_tedium/wiki/digital
 
-	 pi@raspberrypi:~ $ cd MachineListening/ML_Module/
-	 pi@raspberrypi:~ $ make
-	 sudo cp ~/portaudio/lib/.libs/libportaudio.a ~/MachineListening/ML_Module/include/portaudio
+	 pi@raspberrypi:~ $ cd MachineListening/ML_Module/  
+	 pi@raspberrypi:~ $ make  
+	 sudo cp ~/portaudio/lib/.libs/libportaudio.a ~/MachineListening/ML_Module/include/portaudio  
 
-
+### alsa.conf 
 	 pi@raspberrypi:~ $ sudo nano /usr/share/alsa/alsa.conf 
 
->comment out
-pcm.front cards.pcm.front
-pcm.rear cards.pcm.rear
-pcm.center_lfe cards.pcm.center_lfe
-pcm.side cards.pcm.side
-pcm.surround21 cards.pcm.surround21
-pcm.surround40 cards.pcm.surround40
-pcm.surround41 cards.pcm.surround41
-pcm.surround50 cards.pcm.surround50
-pcm.surround51 cards.pcm.surround51
-pcm.surround71 cards.pcm.surround71
-pcm.iec958 cards.pcm.iec958
-pcm.hdmi cards.pcm.hdmi
-pcm.modem cards.pcm.modem
-pcm.phoneline cards.pcm.phoneline
+In alsa.conf comment out the following:  
+>pcm.front cards.pcm.front  
+pcm.rear cards.pcm.rear  
+pcm.center_lfe cards.pcm.center_lfe  
+pcm.side cards.pcm.side  
+pcm.surround21 cards.pcm.surround21  
+pcm.surround40 cards.pcm.surround40  
+pcm.surround41 cards.pcm.surround41  
+pcm.surround50 cards.pcm.surround50  
+pcm.surround51 cards.pcm.surround51  
+pcm.surround71 cards.pcm.surround71  
+pcm.iec958 cards.pcm.iec958  
+pcm.hdmi cards.pcm.hdmi  
+pcm.modem cards.pcm.modem  
+pcm.phoneline cards.pcm.phoneline  
 	
 	pi@raspberrypi:~ $ sudo /etc/init.d/alsa-utils restart
 
@@ -146,7 +147,7 @@ turn that off by doing sudo systemctl mask getty@tty1.service
 https://askubuntu.com/questions/679419/how-to-make-auto-login-work-in-ubuntu-no-display-manager
 https://unix.stackexchange.com/questions/42359/how-can-i-autologin-to-desktop-with-systemd
 
-Use bash_profile
+Use bash_profile to make it run on login
 	 sudo nano ~/.bash_profile
 
 	 if [[ -z $DISPLAY ]] && [[ $(tty) = /dev/tty1 ]]; then
