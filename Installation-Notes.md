@@ -1,14 +1,14 @@
- ### Terminal Tedium
- http://www.musicinformatics.gatech.edu/wp-content_nondefault/uploads/2016/05/7100_Latinal_ML_Final.pdf
- https://github.com/chrislatina/MachineListening
- https://github.com/mxmxmx/terminal_tedium/wiki/hardware-basics
+ ### References
+ http://www.musicinformatics.gatech.edu/wp-content_nondefault/uploads/2016/05/7100_Latinal_ML_Final.pdf  
+ https://github.com/chrislatina/MachineListening  
+ https://github.com/mxmxmx/terminal_tedium/wiki/hardware-basics  
 
 ###  download RASPBIAN JESSIE LITE
- https://www.raspberrypi.org/downloads/raspbian/
+https://www.raspberrypi.org/downloads/raspbian/
 
 ### get Etcher to flash your SD card
- https://www.raspberrypi.org/documentation/installation/installing-images/README.md
- https://etcher.io
+https://www.raspberrypi.org/documentation/installation/installing-images/README.md  
+https://etcher.io
 
 or use command line instructions here
 	 https://www.raspberrypi.org/documentation/installation/installing-images/mac.md
