@@ -1,8 +1,14 @@
- ### References
+
+ # References
  http://www.musicinformatics.gatech.edu/wp-content_nondefault/uploads/2016/05/7100_Latinal_ML_Final.pdf  
  https://github.com/chrislatina/MachineListening  
  https://github.com/mxmxmx/terminal_tedium/wiki/hardware-basics  
+ https://github.com/mxmxmx/terminal_tedium/wiki/wm8731  
 
+This guide assumes the use of the Terminal Tedium with the wm8731 DAC
+Tested with raspberry pi zero (W)
+
+# Installation
 ###  download RASPBIAN JESSIE LITE
 https://www.raspberrypi.org/downloads/raspbian/
 
