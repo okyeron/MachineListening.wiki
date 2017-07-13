@@ -5,8 +5,8 @@
  https://github.com/mxmxmx/terminal_tedium/wiki/hardware-basics  
  https://github.com/mxmxmx/terminal_tedium/wiki/wm8731  
 
-This guide assumes the use of the Terminal Tedium with the wm8731 DAC
-Tested with raspberry pi zero (W)
+This guide assumes the use of the Terminal Tedium hardware with the wm8731 DAC  
+Tested with raspberry pi zero (W)  
 
 # Installation
 ###  download RASPBIAN JESSIE LITE
