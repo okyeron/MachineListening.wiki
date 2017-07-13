@@ -92,7 +92,7 @@ and add this line: blacklist snd_bcm2835
 https://github.com/mxmxmx/terminal_tedium/wiki/DAC
 
 
-### portaudio
+### Install portaudio
 
 PortAudio uses "autoconf" tools to generate Makefiles, so install that
 	 pi@raspberrypi:~ $ sudo apt-get install autoconf
@@ -149,7 +149,7 @@ pcm.phoneline cards.pcm.phoneline
 	
 	pi@raspberrypi:~ $ sudo /etc/init.d/alsa-utils restart
 
-### READY TO RUN!
+# READY TO RUN!
 	 sudo python ~/MachineListening/pullup.py
 	 sudo ~/MachineListening/ML_Module/mycc
 
