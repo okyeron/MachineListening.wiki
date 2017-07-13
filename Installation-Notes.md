@@ -14,10 +14,14 @@ or use command line instructions here
 	 https://www.raspberrypi.org/documentation/installation/installing-images/mac.md
 
 ### Access via SSH / WiFi
-Add ssh and wpa_supplicant.conf to boot volume for WiFi and SSH access
+Remove '.txt' from ssh.txt file in the github code.
+Copy ssh and wpa_supplicant.conf to boot volume of the microSD card for WiFi and SSH access
+Eject microSD card
 
-put the microSD card in the RasPi and get it setup - "Using Raspian" section here
+Put the microSD card in the RasPi and get it setup - "Using Raspian" section here
 https://github.com/mxmxmx/terminal_tedium/wiki/setting-up-linux
+
+These steps can be done with the RasPi running on it's own - just powered from USB (i.e. not plugged into the Terminal Tedium)
 
 ### SSH to raspi
 	 local:~ $ ssh pi@[your-pi-IP]
@@ -55,6 +59,7 @@ This installs pd, but does not setup system paths you need to run pd like this
 See  https://oshlab.com/setting-samba-raspberry-pi/
 Think about changing directory permissions if needed
 
+### At this point you will want to have the RasPi attached to the Terminal Tedium
 
 ### CHECK amixer and alsamixer
 Do they work? If not... do we need to grab alsa-utils?
@@ -64,7 +69,7 @@ Do they work? If not... do we need to grab alsa-utils?
 	 pi@raspberrypi:~ $ sudo nano /etc/asound.conf
 
 
-### CHECK BOOT CONFIG (This is setup by terminal tedium install script)
+### CHECK BOOT CONFIG (This is setup by terminal tedium install script so it should be good)
 	 pi@raspberrypi:~ $ sudo nano /boot/config.txt
 
 This one should be there for wm8731 
@@ -76,6 +81,10 @@ and add this line: blacklist snd_bcm2835
 	 pi@raspberrypi:~ $ sudo nano /etc/modprobe.d/raspi-blacklist.conf
 	 	blacklist snd_bcm2835
 	 pi@raspberrypi:~ $ sudo reboot
+
+### Run Terminal Tedium DAC tests
+https://github.com/mxmxmx/terminal_tedium/wiki/DAC
+
 
 ### portaudio
 
@@ -102,7 +111,6 @@ the directory /usr/local/lib
 	 pi@raspberrypi:~/portaudio $ sudo ldconfig
 
 
-
 ### Clone machine learning
 	 pi@raspberrypi:~ $ git clone https://github.com/chrislatina/MachineListening
 	 pi@raspberrypi:~ $ git clone https://github.com/okyeron/MachineListening
@@ -114,7 +122,7 @@ see https://github.com/mxmxmx/terminal_tedium/wiki/digital
 	 pi@raspberrypi:~ $ make  
 	 sudo cp ~/portaudio/lib/.libs/libportaudio.a ~/MachineListening/ML_Module/include/portaudio  
 
-### alsa.conf 
+### Edit alsa.conf 
 	 pi@raspberrypi:~ $ sudo nano /usr/share/alsa/alsa.conf 
 
 In alsa.conf comment out the following:  
