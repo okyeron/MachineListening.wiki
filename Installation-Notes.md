@@ -39,6 +39,7 @@ https://www.raspberrypi.org/documentation/raspbian/updating.md
        `pi@raspberrypi:~ $ sudo apt-get dist-upgrade`  
 
 Do we also need to do this rpi-update?  
+
 **Install rpi-update**  
      `pi@raspberrypi:~ $ sudo apt-get install rpi-update`
   
