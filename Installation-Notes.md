@@ -65,7 +65,7 @@ This installs pd, but does not setup system paths you need to run pd like this
 	 `sudo /home/pi/pd-0.47-1/bin/pd`
 
 ### Do you want samba? 
-See  https://oshlab.com/setting-samba-raspberry-pi/
+See  https://oshlab.com/setting-samba-raspberry-pi/  
 Think about changing directory permissions if needed
 
 ### At this point you will want to have the RasPi attached to the Terminal Tedium
