@@ -35,7 +35,7 @@ These steps can be done with the RasPi running on it's own - just powered from U
 
 ### Run updates
 https://www.raspberrypi.org/documentation/raspbian/updating.md  
-       `pi@raspberrypi:~ $ sudo apt-get update  `
+       `pi@raspberrypi:~ $ sudo apt-get update`  
        `pi@raspberrypi:~ $ sudo apt-get dist-upgrade`  
 
 Do we also need to do this rpi-update?  
