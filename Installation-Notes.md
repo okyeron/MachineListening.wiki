@@ -34,20 +34,20 @@ These steps can be done with the RasPi running on it's own - just powered from U
 	 local:~ $ [enter your password]
 
 ### Run updates
-https://www.raspberrypi.org/documentation/raspbian/updating.md
-       pi@raspberrypi:~ $ sudo apt-get update
-       pi@raspberrypi:~ $ sudo apt-get dist-upgrade
+https://www.raspberrypi.org/documentation/raspbian/updating.md  
+       pi@raspberrypi:~ $ sudo apt-get update  
+       pi@raspberrypi:~ $ sudo apt-get dist-upgrade  
 
-Do we also need to do this rpi-update? 
-install rpi-update
+Do we also need to do this rpi-update?  
+install rpi-update  
 	 pi@raspberrypi:~ $ sudo apt-get install rpi-update
-
-Run updates
-	 pi@raspberrypi:~ $ sudo rpi-update
-	 pi@raspberrypi:~ $ sudo reboot
-
-get libsound-dev
-	 pi@raspberrypi:~ $ sudo apt-get install libasound-dev
+  
+Run updates  
+	 pi@raspberrypi:~ $ sudo rpi-update  
+	 pi@raspberrypi:~ $ sudo reboot  
+  
+get libsound-dev  
+	 pi@raspberrypi:~ $ sudo apt-get install libasound-dev  
 
 
 ### Install Terminal Tedium software
