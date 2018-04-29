@@ -40,7 +40,7 @@ https://www.raspberrypi.org/documentation/raspbian/updating.md
 
 Do we also need to do this rpi-update?  
 install rpi-update  
-	 pi@raspberrypi:~ $ sudo apt-get install rpi-update
+     pi@raspberrypi:~ $ sudo apt-get install rpi-update
   
 Run updates  
 	 pi@raspberrypi:~ $ sudo rpi-update  
@@ -60,8 +60,8 @@ this will automatically reboot
 
 NOTE WiringPi is already installed by the Terminal Tedium Script
 
-This installs pd, but does not setup system paths you need to run pd like this
-	 sudo /home/pi/pd-0.47-1/bin/pd
+This installs pd, but does not setup system paths you need to run pd like this  
+	 `sudo /home/pi/pd-0.47-1/bin/pd`
 
 ### Do you want samba? 
 See  https://oshlab.com/setting-samba-raspberry-pi/
@@ -70,24 +70,25 @@ Think about changing directory permissions if needed
 ### At this point you will want to have the RasPi attached to the Terminal Tedium
 
 ### CHECK amixer and alsamixer
-Do they work? If not... do we need to grab alsa-utils?
-	 pi@raspberrypi:~ $ sudo apt-get install alsa-utils
+Do they work? If not... do we need to grab alsa-utils?  
+	 `pi@raspberrypi:~ $ sudo apt-get install alsa-utils`
 
-### CHECK asound.conf
+### CHECK asound.conf  
 	 pi@raspberrypi:~ $ sudo nano /etc/asound.conf
 
 
-### CHECK BOOT CONFIG (This is setup by terminal tedium install script so it should be good)
+### CHECK BOOT CONFIG (This is setup by terminal tedium install script so it should be good)  
 	 pi@raspberrypi:~ $ sudo nano /boot/config.txt
 
-This one should be there for wm8731 
-	dtoverlay=rpi-proto
+This one should be there for wm8731  
+	`dtoverlay=rpi-proto`
 
 ### Blacklist the onboard audio: 
 create a file called raspi-blacklist.conf in /etc/modprobe.d/ (if it's not already there) 
-and add this line: blacklist snd_bcm2835
+and add this line: blacklist snd_bcm2835  
 	 pi@raspberrypi:~ $ sudo nano /etc/modprobe.d/raspi-blacklist.conf
 	 	blacklist snd_bcm2835
+
 	 pi@raspberrypi:~ $ sudo reboot
 
 ### Run Terminal Tedium DAC tests
