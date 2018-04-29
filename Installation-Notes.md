@@ -156,8 +156,10 @@ pcm.phoneline cards.pcm.phoneline
 
 ### Make it run at startup?
 Autologin - https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=127042
-turn on with sudo systemctl enable getty@tty1.service
-turn that off by doing sudo systemctl mask getty@tty1.service
+turn on with 
+	 sudo systemctl enable getty@tty1.service
+turn that off by doing 
+	 sudo systemctl mask getty@tty1.service
 
 https://askubuntu.com/questions/679419/how-to-make-auto-login-work-in-ubuntu-no-display-manager
 
