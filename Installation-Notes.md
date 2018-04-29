@@ -160,6 +160,7 @@ turn on with sudo systemctl enable getty@tty1.service
 turn that off by doing sudo systemctl mask getty@tty1.service
 
 https://askubuntu.com/questions/679419/how-to-make-auto-login-work-in-ubuntu-no-display-manager
+
 https://unix.stackexchange.com/questions/42359/how-can-i-autologin-to-desktop-with-systemd
 
 Use bash_profile to make it run on login
