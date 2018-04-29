@@ -158,6 +158,7 @@ pcm.phoneline cards.pcm.phoneline
 Autologin - https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=127042
 turn on with 
 	 sudo systemctl enable getty@tty1.service
+
 turn that off by doing 
 	 sudo systemctl mask getty@tty1.service
 
